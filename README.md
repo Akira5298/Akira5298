@@ -71,19 +71,3 @@ I'm **Akira**, a **BSc Computer Science student at the University of Southampton
 **Data & engineering tools**
 
 ![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=22D3EE) ![SQLite](https://img.shields.io/badge/SQLite-0B1220?style=flat-square&logo=sqlite&logoColor=22D3EE) ![MATLAB](https://img.shields.io/badge/MATLAB-0B1220?style=flat-square&logoColor=22D3EE) ![Figma](https://img.shields.io/badge/Figma-0B1220?style=flat-square&logo=figma&logoColor=22D3EE) `Quartus / ModelSim` · `KiCad` · `Cisco Packet Tracer`
-
-### Minesweeper 💠
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akira5298/Akira5298/output/minesweeper-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akira5298/Akira5298/output/minesweeper-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/Akira5298/Akira5298/output/minesweeper-contribution-graph-dark.svg" alt="Minesweeper contribution graph animation" width="100%" />
-  </picture>
-</div>
-
-### Space Shooter 🚀
-
-<div align="center">
-  <img src="assets/space-shooter.gif" alt="Space Shooter animation based on my GitHub contributions" width="95%" />
-</div>
