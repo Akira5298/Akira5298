@@ -67,28 +67,20 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
   </picture>
 </div>
 
-## Selected projects
+## Featured projects
 
 | Project | Highlights | Technologies |
 | :--- | :--- | :--- |
-| **AI-Powered Instagram Messaging Assistant** | Personalised AI replies, adaptive communication and automated messaging. | Python, SwiftUI, FastAPI, PostgreSQL, Claude API |
-| **Industrial Control Panel** | Industrial AXI software and physical machine integration. | Kotlin, Java, C++, Compose Desktop |
-| **DROPVERSE — iOS Rhythm Platformer** | Procedural generation, rhythm-based gameplay and audio-reactive visuals. | Swift, SpriteKit, AVFoundation |
-| **AI-Driven Content Automation** | Automated 15 social media accounts, gaining 1,000+ followers in one month. | AI Agents, Automation |
-| **Linear Regression from Scratch** | Normal Equation, pseudoinverse and model evaluation. | Python, NumPy |
-| **Nonlinear Machine Learning Models** | Nonlinear classification, polynomial regression and feature engineering. | Python, scikit-learn |
-| **Perceptron Learning Algorithm** | Perceptron implementation and animated decision boundaries. | Python, NumPy, Matplotlib |
+| **AI-Powered Instagram Messaging Assistant** | Personalised LLM responses, adaptive communication and autonomous messaging. | Python, SwiftUI, FastAPI, PostgreSQL, Claude API |
+| **Industrial Control Panel** | Industrial AXI software with real-time hardware integration. | Kotlin, Java, C++, Compose Desktop |
+| **DROPVERSE — iOS Rhythm Platformer** | Procedural generation, beat-synchronised gameplay and audio-reactive visuals. | Swift, SpriteKit, AVFoundation |
+| **Machine Learning Algorithms** | Regression from scratch, nonlinear classification and perceptron learning. | Python, NumPy, scikit-learn |
+| **AI-Driven Content Automation** | Automated 15 social media accounts, gaining 1,000+ followers in one month. | AI Agents, Workflow Automation |
 | **Retail Management System** | Inventory, authentication, checkout and database management. | Java, JavaFX, SQLite |
-| **Gold Price Tracker** | Automated scraping, data pipelines and market visualisation. | Bash, MySQL, GNUplot |
-| **8-Bit Microprocessor & XOR Encryption** | Custom processor instructions and encryption/decryption. | SystemVerilog, FPGA |
-| **Banking System Application** | Account management, authentication and transactions. | C |
-| **Customer Analytics & Business Strategy** | LTV analysis, customer segmentation and clustering. | Data Analytics, Statistics |
-| **Mixed-Signal RFID Detector PCB** | Two-layer PCB with automated design verification. | KiCad, GitHub Actions |
-| **Multi-Carrier Communication System** | Modulation, signal reconstruction and noise filtering. | MATLAB, DSP |
-| **AVR Embedded Systems** | Microcontroller programming, interrupts and sensor interfacing. | Embedded C, AVR |
-| **Computational Reality & Simulation Theory** | Independent interdisciplinary research preprint with 38 references. | LaTeX, Computational Modelling |
-| **Universality and Chaos** | Experimental analysis of nonlinear dynamics and bifurcations. | Physics, Mathematics |
-| **TokyoEra — Japanese Streetwear Brand** | Original apparel design and e-commerce development. | Printful, Etsy |
+| **8-Bit Microprocessor & XOR Encryption** | Custom processor instructions, FPGA architecture and encryption. | SystemVerilog, FPGA |
+| **Gold Price Tracker** | Automated data collection, database integration and market analysis. | Bash, MySQL, GNUplot |
+| **Mixed-Signal RFID Detector PCB** | Two-layer PCB with automated verification and zero ERC/DRC violations. | KiCad, GitHub Actions |
+| **Computational Reality & Simulation Theory** | Published interdisciplinary research preprint with 38 references. | LaTeX, Computer Science, Physics |
 
 <div align="center">
 
@@ -188,7 +180,11 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
 **Open to internship and research opportunities in AI/ML, Software Engineering, and R&D.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akira-fukutomi/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-0B1220?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:aacf1n23@soton.ac.uk)
+[![Linktree](https://img.shields.io/badge/Linktree-My_Links-0B1220?style=for-the-badge&logo=linktree&logoColor=22D3EE)](https://linktr.ee/YOUR_USERNAME)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Akira5298)
+
+**[aacf1n23@soton.ac.uk](mailto:aacf1n23@soton.ac.uk)** · **[linkedin.com/in/akira-fukutomi](https://www.linkedin.com/in/akira-fukutomi/)**
 
 *"Exploring ideas through research, engineering, and experimentation."*
 
