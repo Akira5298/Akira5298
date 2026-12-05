@@ -72,15 +72,11 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
 | Project | Highlights | Technologies |
 | :--- | :--- | :--- |
 | **AI-Powered Instagram Messaging Assistant** | Personalised LLM responses, adaptive communication and autonomous messaging. | Python, SwiftUI, FastAPI, PostgreSQL, Claude API |
-| **Industrial Control Panel** | Industrial AXI software with real-time hardware integration. | Kotlin, Java, C++, Compose Desktop |
+| **Industrial Control Panel** | Industrial AXI software with real-time monitoring and physical hardware integration. | Kotlin, Java, C++, Compose Desktop |
 | **DROPVERSE — iOS Rhythm Platformer** | Procedural generation, beat-synchronised gameplay and audio-reactive visuals. | Swift, SpriteKit, AVFoundation |
 | **Machine Learning Algorithms** | Regression from scratch, nonlinear classification and perceptron learning. | Python, NumPy, scikit-learn |
-| **AI-Driven Content Automation** | Automated 15 social media accounts, gaining 1,000+ followers in one month. | AI Agents, Workflow Automation |
-| **Retail Management System** | Inventory, authentication, checkout and database management. | Java, JavaFX, SQLite |
+| **Retail Management System** | Authentication, inventory management, checkout and database persistence. | Java, JavaFX, SQLite |
 | **8-Bit Microprocessor & XOR Encryption** | Custom processor instructions, FPGA architecture and encryption. | SystemVerilog, FPGA |
-| **Gold Price Tracker** | Automated data collection, database integration and market analysis. | Bash, MySQL, GNUplot |
-| **Mixed-Signal RFID Detector PCB** | Two-layer PCB with automated verification and zero ERC/DRC violations. | KiCad, GitHub Actions |
-| **Computational Reality & Simulation Theory** | Published interdisciplinary research preprint with 38 references. | LaTeX, Computer Science, Physics |
 
 <div align="center">
 
