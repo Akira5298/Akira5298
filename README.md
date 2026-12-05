@@ -51,7 +51,7 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
 | :--- | :--- |
 | **University of Southampton Malaysia** | BSc Computer Science · 2025–2028 (Expected) |
 | **University of Southampton, UK** | Electrical and Electronics Engineering with Foundation Year · 2023–2025 |
-| **Seoul National University** | Machine Learning Summer Programme · University of Southampton Mobility Scholarship · 2025 |
+| **Seoul National University** | Machine Learning Summer Programme · Scholarship · 2025 |
 | **Stanford University — SPICE** | Stanford e-Japan Award Winner · Fully Funded · 2021 |
 | **California State University, Chico** | Global Leadership Development Programme · Fully Funded · 2019 |
 
@@ -69,41 +69,26 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
 
 ## Selected projects
 
-### Artificial Intelligence & Machine Learning
-
-| Project | Description | Technologies |
+| Project | Highlights | Technologies |
 | :--- | :--- | :--- |
-| **AI-Powered Instagram Messaging Assistant** | Developed an intelligent iOS messaging assistant featuring autonomous AI replies, communication-style learning, message scheduling, consent management and human-in-the-loop review. | Python, SwiftUI, FastAPI, PostgreSQL, Claude API |
-| **AI-Driven Content Automation** | Developed an AI-agent workflow automating content generation and distribution across 15 social media accounts, gaining over 1,000 followers in one month. | AI Agents, Workflow Automation |
-| **Linear Regression from Scratch** | Implemented regression using the Normal Equation, pseudoinverse and least-squares methods, with interactive performance analysis and visualisation. | Python, NumPy |
-| **Nonlinear ML Models** | Developed classification and polynomial regression models, investigating feature engineering, model complexity and overfitting. | Python, NumPy, scikit-learn |
-| **Perceptron Learning Algorithm** | Implemented the perceptron algorithm from scratch with animated decision-boundary visualisations and convergence analysis. | Python, NumPy, Matplotlib |
-
-### Software Engineering & Data
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| **Industrial Control Panel** | Developed a centralised machine control interface with asynchronous hardware operations, real-time monitoring, safety interlocks and physical-machine integration. | Kotlin, Compose Desktop, Java, C++, RMI, JNI |
-| **DROPVERSE — iOS Rhythm Platformer** | Developed an EDM rhythm game featuring procedural level generation, beat-synchronised gameplay, physics-based interactions and audio-reactive environments. | Swift, SwiftUI, SpriteKit, AVFoundation |
-| **Retail Management System** | Built a desktop retail application with authentication, inventory management, checkout, order tracking, PDF receipt generation and database persistence. | Java, JavaFX, SQLite |
-| **Gold Price Tracker** | Developed an automated data pipeline with web scraping, data cleaning, database integration, scheduled collection and 12+ analytical visualisations. | Bash, Linux, MySQL, GNUplot |
-| **Banking System Application** | Implemented a banking application with account management, authentication, transactions, file-based persistence and input validation. | C |
-
-### Embedded Systems & Engineering
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| **8-Bit Microprocessor & XOR Encryption** | Extended a three-stage microprocessor with custom XOR instructions, memory-mapped I/O and an encryption/decryption program validated through simulation. | SystemVerilog, FPGA, Icarus Verilog |
-| **Mixed-Signal RFID Detector PCB** | Designed a two-layer RFID detector PCB with custom components and a printed spiral antenna, achieving zero ERC and post-refill DRC violations through automated verification. | KiCad, GitHub Actions, Embedded Systems |
-| **Multi-Carrier Communication System** | Implemented a five-carrier communication system with modulation, FFT-based signal processing, FIR filtering and noise analysis. Achieved a reconstruction SNR of 18.47 dB in the original simulation. | MATLAB, Digital Signal Processing |
-| **AVR Embedded Systems** | Developed seven microcontroller programs covering PWM, ADC, digital I/O, hardware timers, external interrupts and sensor interfacing. | Embedded C, AVR, ATmega644P |
-
-### Research & Scientific Computing
-
-| Project | Description |
-| :--- | :--- |
-| **Computational Reality & Simulation Theory** | Authored a ~7,000-word interdisciplinary research paper with 38 references, exploring computational efficiency, quantum mechanics, information theory and a speculative model of collective consciousness. Published as a preprint on Zenodo and PhilPapers. |
-| **Universality and Chaos — Nonlinear Dynamics** | Investigated period-doubling bifurcations in a chaotic oscillator circuit, experimentally estimating the Feigenbaum constant with a 3.07% difference from its theoretical value. |
+| **AI-Powered Instagram Messaging Assistant** | Personalised AI replies, adaptive communication and automated messaging. | Python, SwiftUI, FastAPI, PostgreSQL, Claude API |
+| **Industrial Control Panel** | Industrial AXI software and physical machine integration. | Kotlin, Java, C++, Compose Desktop |
+| **DROPVERSE — iOS Rhythm Platformer** | Procedural generation, rhythm-based gameplay and audio-reactive visuals. | Swift, SpriteKit, AVFoundation |
+| **AI-Driven Content Automation** | Automated 15 social media accounts, gaining 1,000+ followers in one month. | AI Agents, Automation |
+| **Linear Regression from Scratch** | Normal Equation, pseudoinverse and model evaluation. | Python, NumPy |
+| **Nonlinear Machine Learning Models** | Nonlinear classification, polynomial regression and feature engineering. | Python, scikit-learn |
+| **Perceptron Learning Algorithm** | Perceptron implementation and animated decision boundaries. | Python, NumPy, Matplotlib |
+| **Retail Management System** | Inventory, authentication, checkout and database management. | Java, JavaFX, SQLite |
+| **Gold Price Tracker** | Automated scraping, data pipelines and market visualisation. | Bash, MySQL, GNUplot |
+| **8-Bit Microprocessor & XOR Encryption** | Custom processor instructions and encryption/decryption. | SystemVerilog, FPGA |
+| **Banking System Application** | Account management, authentication and transactions. | C |
+| **Customer Analytics & Business Strategy** | LTV analysis, customer segmentation and clustering. | Data Analytics, Statistics |
+| **Mixed-Signal RFID Detector PCB** | Two-layer PCB with automated design verification. | KiCad, GitHub Actions |
+| **Multi-Carrier Communication System** | Modulation, signal reconstruction and noise filtering. | MATLAB, DSP |
+| **AVR Embedded Systems** | Microcontroller programming, interrupts and sensor interfacing. | Embedded C, AVR |
+| **Computational Reality & Simulation Theory** | Independent interdisciplinary research preprint with 38 references. | LaTeX, Computational Modelling |
+| **Universality and Chaos** | Experimental analysis of nonlinear dynamics and bifurcations. | Physics, Mathematics |
+| **TokyoEra — Japanese Streetwear Brand** | Original apparel design and e-commerce development. | Printful, Etsy |
 
 <div align="center">
 
