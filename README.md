@@ -9,6 +9,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Akira5298-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Akira5298)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akira-fukutomi/)
+[![Sonic Dimensions](https://img.shields.io/badge/Sonic_Dimensions-Discover_Your_Frequency-0B1220?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://sonic-dimensions.app)
 
 </div>
 
@@ -94,6 +95,13 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
   </picture>
 </div>
 
+## Websites
+
+| Website | Description |
+| :--- | :--- |
+| **[akirafukutomi.com](https://akirafukutomi.com)** | Interactive personal portfolio combining engineering, music, creative coding and digital experiences. |
+| **[sonic-dimensions.app](https://sonic-dimensions.app)** | Immersive audiovisual platform exploring personality, music and self-discovery through 20 interactive dimensions. |
+
 ## Tech arsenal
 
 ### Programming languages
@@ -157,6 +165,16 @@ I'm interested in **Artificial Intelligence, Machine Learning, Software Engineer
 ![AVR](https://img.shields.io/badge/AVR-0B1220?style=flat-square&logoColor=22D3EE)
 
 `Quartus` · `ModelSim` · `Icarus Verilog` · `Surfer` · `Simulink` · `Cisco Packet Tracer` · `PCB Design` · `Digital Signal Processing`
+
+### Web development & computer graphics
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=22D3EE)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=flat-square&logo=html5&logoColor=22D3EE)
+![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=flat-square&logo=css3&logoColor=22D3EE)
+![WebGL](https://img.shields.io/badge/WebGL-0B1220?style=flat-square&logo=webgl&logoColor=22D3EE)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0B1220?style=flat-square&logo=cloudflare&logoColor=22D3EE)
+
+`GLSL Shaders` · `Procedural Generation` · `Web Audio API` · `Audio-Reactive Graphics` · `Creative Coding` · `UI/UX Design` · `Cloudflare Workers`
 
 ## Areas of interest
 
